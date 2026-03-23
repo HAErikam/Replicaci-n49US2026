@@ -169,23 +169,13 @@ These statistical files document three complementary aspects:
   Presents pairwise evaluator differences to help identify which comparisons best explain the observed discrepancies.
 
 - `results_summary_table_en.docx`  
-  Editable Word document that synthesizes, in a single table, the main evidence on execution, pre–post improvement, evaluator differences, and observed consistency in this project.
-
-## Usefulness of each test in this project
-
-| Test / file | What is it used for in this project? | Main result in this project |
-|---|---|---|
-| `Wilcoxon pre–post results (Holm-adjusted).xlsx` | To evaluate whether user stories improve from baseline to reevaluation across INVEST criteria. | Improvements were observed especially in `Negotiable`, `Estimable`, and `Testable`, with differences depending on the evaluation source. |
-| `kruskal_results.csv` | To identify whether experts and GPT-5.1 differ significantly in reevaluation. | The clearest differences are concentrated in `Independent` and `Small`. |
-| `estadisticas_descriptivas.csv` | To describe central tendency and dispersion by criterion and evaluator. | It helps show which evaluator tends to score higher or lower in each dimension. |
-| `variability_by_criterion.csv` | To analyze consistency among evaluators by criterion. | Overall variability is low, although some criteria show greater sensitivity. |
-| `diferencias_evaluadores_con_kruskal.csv` | To specify which evaluator pairs show the greatest discrepancy. | Discrepancies are not uniform; some are concentrated in specific evaluator pairs. |
+  Editable Word document that synthesizes, in a single table, the main evidence on execution, pre–post improvement, evaluator differences, and observed consistency in this context.
 
 ## Editable summary table of results
 
 The package also includes an editable Word summary table:
 
-- `results_summary_table_en.docx`
+- `results_summary_table.pdf`
 
 This document synthesizes, in a single table, the analyzed components, the included evidence, what each artifact evaluates within this project, the main observed result, and its project-specific interpretation. Its purpose is to facilitate the incorporation of results into reports, appendices, or dissemination materials without relying only on the Excel or CSV files.
 
